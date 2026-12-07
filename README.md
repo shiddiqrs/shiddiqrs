@@ -8,4 +8,4 @@ I am preparing for a 2027 PhD in computational oncology.
 
 Most project code is not public yet. Repositories will appear here when a manuscript is published or a tool is ready to share without patient data.
 
-[Website](https://shiddiqrs.github.io/shidiqmd.github.io/)
+[Website](https://shiddiqrs.github.io/)
