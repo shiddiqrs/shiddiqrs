@@ -8,4 +8,8 @@ I am preparing for a 2027 PhD in computational oncology.
 
 Most project code is not public yet. Repositories will appear here when a manuscript is published or a tool is ready to share without patient data.
 
+Public so far:
+
+- [ct-radiomics-preprocess](https://github.com/shiddiqrs/ct-radiomics-preprocess): a reliability audit for CT radiomic features (perturbation ICC, resampling sensitivity, acquisition-shift probe), with DICOM-to-NIfTI preprocessing and PyRadiomics extraction.
+
 [Website](https://shiddiqrs.github.io/)
