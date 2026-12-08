@@ -11,5 +11,6 @@ Most project code is not public yet. Repositories will appear here when a manusc
 Public so far:
 
 - [ct-radiomics-preprocess](https://github.com/shiddiqrs/ct-radiomics-preprocess): a reliability audit for CT radiomic features (perturbation ICC, resampling sensitivity, acquisition-shift probe), with DICOM-to-NIfTI preprocessing and PyRadiomics extraction.
+- [healthbalance](https://github.com/shiddiqrs/healthbalance): a jamovi module for binary clinical outcomes with a rare event. It compares a classifier with and without a class-imbalance method (SMOTE and variants, under-sampling, class weights), with resampling done inside cross-validation. The R code passes `R CMD check`; it has not yet been run inside the jamovi application.
 
 [Website](https://shiddiqrs.github.io/)
